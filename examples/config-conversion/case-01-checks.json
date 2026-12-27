@@ -1,0 +1,23 @@
+{
+  "case": 1,
+  "checked_on": "2026-12-25",
+  "source": "Cisco IOS",
+  "target": "Huawei VRP V200R series",
+  "selected_model": "unspecified",
+  "checks": {
+    "vlans": [
+      10,
+      20
+    ],
+    "access_port_vlan": 10,
+    "trunk_allowed_vlans": [
+      10,
+      20
+    ],
+    "trunk_native_vlan": 10,
+    "svi_ipv4": "192.0.2.1/24",
+    "default_route_next_hop": "192.0.2.254"
+  },
+  "review_items": [],
+  "validation_scope": "Live guest UI output and same-product parser consistency; device acceptance pending."
+}

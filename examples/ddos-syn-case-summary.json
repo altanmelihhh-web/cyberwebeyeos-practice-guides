@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "kind": "observed_synthetic_training_summary",
+  "checked_at": "2026-12-25T12:06:42.013Z",
+  "case_id": "vaka-01",
+  "variant": "standard",
+  "seed": 42,
+  "observation_seconds": 90,
+  "guest_access_verified": true,
+  "ui_language": "English for the introductory SYN case (standard variant); other cases, variants and lesson cards remain partially translated.",
+  "actions": [
+    {
+      "time_seconds": 30,
+      "type": "syn-cookie",
+      "scope": "service"
+    }
+  ],
+  "selected_records": [
+    {
+      "time_seconds": 15,
+      "kind": "network",
+      "protocol": "TCP/443",
+      "evidence_keys": [
+        "network",
+        "targets"
+      ],
+      "flags": "SYN"
+    },
+    {
+      "time_seconds": 15,
+      "kind": "tcp",
+      "protocol": "TCP/443",
+      "evidence_keys": [
+        "tcp"
+      ],
+      "flags": "SYN"
+    }
+  ],
+  "at_90_seconds": {
+    "baseline": {
+      "offeredBps": 51281193.08641976,
+      "offeredPps": 83825.02716049383,
+      "ingressBps": 51281193.08641976,
+      "pending": 90000,
+      "serviceSuccess": 0.3333333333333333,
+      "legitimateLoss": 0,
+      "latency": 120
+    },
+    "with_syn_cookie": {
+      "offeredBps": 51281193.08641976,
+      "offeredPps": 83825.02716049383,
+      "ingressBps": 51281193.08641976,
+      "pending": 1648.40749998608,
+      "serviceSuccess": 1,
+      "legitimateLoss": 0,
+      "latency": 40
+    },
+    "same_offered_traffic": true
+  },
+  "assessment": {
+    "score": 100,
+    "done": true,
+    "passed_checks": 6,
+    "total_checks": 6,
+    "rationale_check": "Only minimum text length is checked; technical correctness is not assessed."
+  },
+  "limitations": [
+    "Browser training model; no traffic is sent to an external target.",
+    "Observed with standard variant and seed 42; not a production benchmark or physical-device test.",
+    "This file summarizes an exported report; it is not the full application export.",
+    "English coverage is verified for the introductory standard SYN case; it does not imply full localization of every DDoS case or lesson."
+  ],
+  "english_ui_validation": {
+    "checked_at": "2026-12-25T15:29:32.923Z",
+    "scope": "vaka-01, standard variant, guided mode",
+    "functional_phases": 52,
+    "untranslated_strings_in_checked_phases": 0,
+    "report_content_language": "en"
+  }
+}

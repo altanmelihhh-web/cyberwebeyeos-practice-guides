@@ -1,0 +1,6 @@
+.DS_Store
+*.eml
+*.csv
+*headshot*
+*send.json
+*approval.json
