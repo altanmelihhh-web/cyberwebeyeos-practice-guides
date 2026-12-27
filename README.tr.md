@@ -19,6 +19,7 @@ Cisco IOS, FortiGate ve BIG-IP komut akışlarını kısa açıklamalar, komutla
 
 ## Teknik örnekler
 
+- [English/Türkçe dönüşüm kontrol listesi](examples/config-conversion/review-checklist.en-tr.md): beklenen alanları önce yazın, sentetik dosyalarla karşılaştırın ve hedef cihazda ayrıca incelenecek maddeleri kaydedin.
 - [Cisco→Huawei sentetik dönüşüm dosyaları](examples/config-conversion/README.md) · [Türkçe uygulama rehberi](https://cyberwebeyeos.com/media-kit/config-conversion/tr/). Kontrol, seçili alanlar ve aynı ürünün ayrıştırıcı tutarlılığıyla sınırlı; gerçek hedef cihaz kabulü henüz doğrulanmadı.
 - [Ücretsiz standart SYN vakası](https://cyberwebeyeos.com/?lang=tr#/ddos-masasi/vaka-01) · [Türkçe rehber](https://cyberwebeyeos.com/media-kit/ddos-syn-case/tr/) · [Sentetik sonuç özeti](examples/ddos-syn-case-summary.json). Kanıt inceleme, savunma kararı, aynı yükte hizmet karşılaştırması, gerekçe yazma ve rapor indirme içerir. Gerçek trafik yakalama veya cihaz performans ölçümü değildir.
 

@@ -43,6 +43,8 @@ Existing recordings with some sped-up steps. Selected content is free; other con
 Two synthetic Cisco-Huawei exercises, input/output files and review findings: https://cyberwebeyeos.com/media-kit/config-conversion/
 Files are in examples/config-conversion/.
 
+[English/Türkçe review checklist](examples/config-conversion/review-checklist.en-tr.md): predict the expected fields, compare the synthetic files and record what still needs target-device review.
+
 ## Free SYN incident-response exercise
 
 [Open the English exercise](https://cyberwebeyeos.com/?lang=en#/ddos-masasi/vaka-01) · [English walkthrough](https://cyberwebeyeos.com/media-kit/ddos-syn-case/) · [Türkçe rehber](https://cyberwebeyeos.com/media-kit/ddos-syn-case/tr/)
